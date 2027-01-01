@@ -1,6 +1,6 @@
 # Clustering of retinal images
 
-Machine learning coursework, completed in December 2026. The goal is to group 5,600 macular optical coherence tomography (OCT) images without using any labels, and to check whether the groups make sense.
+Completed in December 2026. The goal is to group 5,600 macular optical coherence tomography (OCT) images without using any labels, and to check whether the groups make sense.
 
 The clustering does not use the images directly. It uses the embeddings (numeric vectors) extracted from them by three neural networks: ResNet50, ViT-L/16 and Swin Transformer V2.
 
@@ -26,6 +26,6 @@ The notebooks are in Spanish. Run `00` first and `05` last.
 The groups partly follow the image resolution, which depends on the scanner (normalised mutual information of about 0.6), so device and disease may be mixed. There are no real labels or specialist review to confirm what each group means.
 
 ## Data
-The images and embeddings are not included because they are course material. The outputs that showed retinal images have been removed from the notebooks. To run them, place the three embedding files (CSV) in `data/` and the images in `data/images/`.
+The images and embeddings cannot be redistributed and are not included. The outputs that showed retinal images have been removed from the notebooks. To run them, place the three embedding files (CSV) in `data/` and the images in `data/images/`.
 
 Libraries: pandas, NumPy, scikit-learn, SciPy, umap-learn, Matplotlib, Pillow.
